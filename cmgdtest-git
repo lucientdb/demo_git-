@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+
+{
+          int n ;
+    printf("donner n\n");
+    scanf("%d" , &n);
+    if(n%2==0)
+          printf("le nombre est pair %d",n);
+      else
+          printf("le nombre est impair %d",n);
+    return 0;
+}
